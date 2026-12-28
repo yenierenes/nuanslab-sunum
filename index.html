@@ -19,7 +19,7 @@ html:not([data-mode='studio']) #stage{max-width:212vh;margin:0 auto}
 .x-cer,.x-ic{display:contents}
 html:not(.akis):not(.bas) .x-cer,html:not(.akis):not(.bas) .x-ic{display:block;position:absolute;left:0;top:0;width:var(--W);height:var(--H);transform-origin:0 100%}
 html:not(.akis):not(.bas) .x-cer{overflow:hidden;visibility:hidden;z-index:1}html:not(.akis):not(.bas) .x-cer.x-hz{visibility:visible}html:not(.akis):not(.bas) .x-cer.ac{visibility:visible;z-index:2}html:not(.akis):not(.bas) .x-cer.ust{z-index:3}
-html:not(.akis):not(.bas) .x-cer.x-gec{width:calc(calc(var(--W) * 1) + calc(var(--H) * 2));will-change:transform}.x-cer.x-gec>.x-ic{will-change:transform}
+html:not(.akis):not(.bas) .x-cer.x-gec{width:calc(calc(var(--W) * 1) + calc(var(--H) * 2));will-change:transform}.x-cer.x-gec>.x-ic,html:not(.akis):not(.bas) .x-cer.x-hz,.x-cer.x-hz>.x-ic{will-change:transform}
 .lt{--bg:var(--paper);--fg:var(--ink);--mute:#7d7d83}
 .w{position:absolute;inset:0;padding:calc(var(--u) * 4) calc(var(--u) * 4.4) calc(var(--u) * 4.6)}
 h1,h2,h3{font-weight:620;letter-spacing:-.046em;line-height:1;text-wrap:balance}
@@ -125,11 +125,11 @@ video{opacity:0;transition:opacity .5s}video.oynar{opacity:1}
 /* görünmeyen sayfa uyur: çizim ve hareket yok */
 html:not(.akis):not(.bas) .x-cer:not(.ac):not(.x-hz) .s{content-visibility:hidden}
 html:not(.akis):not(.bas) .s:not(.ac) *,html:not(.akis):not(.bas) .s:not(.ac)::before{animation-play-state:paused!important}
-.kap{position:absolute;left:50%;top:50%;width:max(calc(var(--W) * 1),calc(var(--H) * 1.77778));height:max(calc(var(--H) * 1),calc(var(--W) * .5625));transform:translate(-50%,-50%)}.kap>img:not(.bos){width:100%;height:100%;object-fit:cover;max-width:none}.ayu{position:absolute;inset:0;transform-origin:0 100%}.ayi{position:absolute;left:0;top:0;transform-origin:0 100%}.kayar .ayu{right:auto;overflow:hidden;will-change:transform}.kayar .ayi{will-change:transform}.ay{cursor:ew-resize;touch-action:pan-y}
+.kap{position:absolute;left:50%;top:50%;width:max(calc(var(--W) * 1),calc(var(--H) * 1.77778));height:max(calc(var(--H) * 1),calc(var(--W) * .5625));transform:translate(-50%,-50%)}.kap>img:not(.bos){width:100%;height:100%;object-fit:cover;max-width:none}.ayu{position:absolute;inset:0;transform-origin:0 100%}.ayi{position:absolute;left:0;top:0;transform-origin:0 100%}.kayar .ayu{right:auto;overflow:hidden}html:not(.bas) .ayu,html:not(.bas) .ayi{will-change:transform}.ay{cursor:ew-resize;touch-action:pan-y}
 .fk{display:grid;grid-template-columns:repeat(2,max-content);gap:calc(var(--u) * 2.4) calc(var(--u) * 5)}.fk b{display:block;font-size:calc(var(--u) * 5.4)}.fk span{display:block;font-size:calc(var(--u) * 1.3);line-height:1.32;margin-top:calc(var(--u) * .8);max-width:10.5em;opacity:.76}
 /* bölüm açılışı fotoğraf şeritleri (ortak) */
 .op .foto>img{position:absolute;right:0;top:0;width:var(--fw,calc(var(--u) * 62));height:100%;object-fit:cover;object-position:var(--p,50% 50%);max-width:none}.op .foto .pr{position:absolute;inset:0;will-change:transform}.op .foto .pr>div,.op .foto .pr>img{position:absolute;inset:0}.op .foto .pr img{position:absolute;right:0;top:0;width:var(--fw,calc(var(--u) * 62));height:100%;object-fit:cover;object-position:var(--p,50% 50%);max-width:none}.op .foto .mg{opacity:0}.op.bir1 .foto .mg{opacity:1;transition:opacity .55s}.op .kon{opacity:0;transition:opacity .4s}.op.bir1 .kon{opacity:1;transition-delay:1s}
-.akis .ay{height:calc(var(--W) * .9);--H:calc(var(--W) * .9)}.akis .ay .bicak{display:block;--bw:calc(var(--u) * 9.4)}.akis .kap{width:max(calc(var(--W) * 1),calc(var(--H) * 1.77778));height:calc(var(--H) * 1)}.akis .pn2 .logop{display:none}.akis .pn2 .kap>img{object-fit:cover}.akis .pn2>.kap{left:calc(var(--W) * -.02);transform:translate(-22%,-50%)}.akis .pn2 .ayu .kap{left:calc(var(--W) * .44);transform:translate(-22%,-50%)}
+.akis .ay{height:calc(var(--W) * .9);--H:calc(var(--W) * .9)}.akis .ay .bicak{display:block;--bw:calc(var(--u) * 9.4)}.akis .kap{width:max(calc(var(--W) * 1),calc(var(--H) * 1.77778));height:calc(var(--H) * 1)}.akis .pn2 .logop{display:none}.akis .pn2 .kap>img{object-fit:cover}.akis .pn2>.kap{left:calc(var(--W) * -.02);transform:translate(-22%,-50%)}.akis .pn2 .ayu .kap{left:calc(var(--W) * .35);transform:translate(-22%,-50%)}
 .fk4{display:flex;justify-content:space-between;gap:calc(var(--u) * 3)}.fk4 b{display:block;font-size:calc(var(--u) * 5)}.fk4 span{display:block;font-size:calc(var(--u) * 1.35);line-height:1.3;margin-top:calc(var(--u) * .8);max-width:11em;opacity:.8}
 .op.cikar .bicak{opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
 /* tarayıcı çerçevesi */
@@ -433,12 +433,12 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <div class="w"><h2><span class="g">Bu sunumda</span><span data-tocfor></span></h2><div class="vz" aria-hidden="true"><div class="cz"></div><div class="cz"></div></div><ol class="gel" style="--d:.25s"></ol></div>
 </section>
 
-<section class="s op" data-m="marka" data-t="Bölüm açılışı" data-isi="6" data-lock data-fx="parca" data-n="7" style="--ac:var(--blue)">
+<section class="s op" data-m="marka" data-t="Bölüm açılışı" data-isi="7" data-lock data-fx="parca" data-n="7" style="--ac:var(--blue)">
   <div class="foto" style="--fw:calc(var(--u) * 62);background:#c8c8c8"><img data-i="toktut" alt="TOKTUT renk kartları"></div><div class="alan"></div><div class="bicak"></div>
   <div class="w"><h1><span class="g">A brand is more than how it looks,</span><span>it's how it moves forward.</span></h1><div class="alt gel" style="--d:.45s"><p class="nm">Marka Stratejisi &amp; Kimlik</p><p>Konumdan logoya, logodan kullanım kılavuzuna uzanan marka kurulumu.</p></div></div>
 </section>
 
-<section class="s lt kp" data-m="marka" data-t="Kapsam" data-isi="7" data-fx="kapsam" style="--ac:var(--blue)">
+<section class="s lt kp" data-m="marka" data-t="Kapsam" data-isi="8" data-fx="kapsam" style="--ac:var(--blue)">
   <div class="w"><h2><span class="g">Önce markanın sözünü buluruz,</span><span>sonra yüzünü.</span></h2><div class="vz" aria-hidden="true"><div class="cz"></div><div class="cz"></div></div>
   <div class="ls"><div><h3>Strateji</h3><ul><li><img data-i="bast_b" alt="">Marka stratejisi ve konumlandırma</li><li><img data-i="q_nhc_b" alt="">Pazar ve rakip araştırması</li><li><img data-i="p_life" alt="">Hedef kitle içgörüsü</li><li><img data-i="pan_kv1" alt="">Pazarlama iletişimi stratejisi</li></ul></div>
   <div><h3>Kimlik</h3><ul><li><img data-i="bast_rozet" alt="">Logo ve marka kimliği</li><li><img data-i="toktut" alt="">Renk, tipografi ve ikon sistemi</li><li><img data-i="kd_kapak" alt="">Marka kullanım kılavuzu</li><li><img data-i="pan_dosya" alt="">Kurumsal evrak, tabela ve araç uygulamaları</li></ul></div></div></div>
@@ -459,7 +459,7 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <div class="gel" style="--d:.65s"><p class="p">Adı biliniyordu; logosu ve sitesi, dönüştüğü kurumsal yapının gerisinde kalmıştı. Adı ve hafızasını koruduk. Harfleri keskinleştirdik, üstüne markanın kendi dilinden bir kubbe kurduk.</p><p class="meta">PAN Güvenlik · Alarm, kamera ve yangın algılama sistemleri</p></div></div>
 </section>
 
-<section class="s ay pn2" data-m="marka" data-t="PAN: önce ve sonra" data-sc="pan" data-fx="ayir" style="--bg:#e9ebee">
+<section class="s ay pn2" data-m="marka" data-t="PAN: önce ve sonra" data-isi="6" data-sc="pan" data-fx="ayir" style="--bg:#e9ebee">
   <div class="kap"><img data-i="pan_new" alt="PAN Güvenlik, yeni logolu siren"><img class="bos" data-i="pan_bos" alt=""><div class="logop sifir mavi" data-k="pan"><svg role="img" aria-label="PAN logosu" xmlns="http://www.w3.org/2000/svg" viewBox="170 100 2920 2090"><g fill="#fff"><path d="M1646.7,1155.6h-277.2l-351.6,813h298l61-156.6h354.6l61,156.6h297.5l-351.6-813h-91.8ZM1447,1632.2l105.1-269.9h4.5l105.1,269.9h-214.7Z" /><path d="M299.9,1155.6h-124.8v447.2s0,0,0,0v365.7h281.7v-214.7h265.2c74,0,137.5-12.8,190.7-38.3,53.1-25.5,94-60.7,122.5-105.6,28.5-44.9,42.8-96.6,42.8-155.2v-1.1c0-59.3-14.2-111.4-42.5-156.1-28.4-44.7-69.2-79.5-122.5-104.5-53.4-25-117-37.5-191-37.5h-422.1M792.4,1458.1c0,33.4-10.3,58.9-30.7,76.3-20.5,17.5-50,26.2-88.7,26.2h-216.2v-206.2h216.2c38.3,0,67.8,8.7,88.5,26.2,20.7,17.5,31,42.9,31,76.3v1.1Z" /><polygon points="2947.2 1155.6 2808.7 1155.6 2808.7 1589.6 2387.9 1155.6 2147.9 1155.6 2147.9 1968.5 2422.2 1968.5 2422.2 1527.1 2844.2 1968.5 3066.8 1968.5 3083.1 1968.5 3083.1 1155.6 2947.2 1155.6" /></g><path d="M1623.5,281.4c525.6,0,987.1,279.7,1243.6,698h203.9C2796.9,459.4,2251.1,103.9,1623.5,103.9S450.2,459.4,176.1,979.5h203.9c256.5-418.3,717.9-698,1243.5-698Z" fill="#aeb3ca" /><rect x="175.1" y="2144.7" width="2906.2" height="40.7" fill="#aeb3ca" /></svg></div></div>
   <div class="ayu"><div class="kap"><img data-i="pan_old" alt="PAN Güvenlik, eski logolu siren"></div></div>
   <div class="bicak"></div><span class="tag" style="left:calc(var(--u) * 2.2);top:calc(var(--u) * 2.2)">Önce</span><span class="tag" style="right:calc(var(--u) * 2.2);top:calc(var(--u) * 2.2)">Sonra</span>
@@ -485,12 +485,12 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <div class="yg"><img data-i="pg_aile" alt="PAN kurumsal kimlik kılavuzu, logo ailesi"><img data-i="pg_logo" alt="PAN kurumsal kimlik kılavuzu, logo kullanımı"><img data-i="pg_tipo" alt="PAN kurumsal kimlik kılavuzu, tipografi"><img data-i="pg_ikon" alt="PAN kurumsal kimlik kılavuzu, ikonografi"><img data-i="pg_illus" alt="PAN kurumsal kimlik kılavuzu, illüstrasyon dili"><img data-i="pg_dijital" alt="PAN kurumsal kimlik kılavuzu, dijital uygulamalar"></div>
 </section>
 
-<section class="s kbb" data-m="marka" data-t="PAN: uygulama" data-isi="10" style="--bg:#0a1538;--mute:#8e99c9">
+<section class="s kbb" data-m="marka" data-t="PAN: uygulama" data-isi="11" style="--bg:#0a1538;--mute:#8e99c9">
   <div class="w"><h2><span class="g">Kubbe önce kâğıda,</span><span>sonra kampanyaya indi.</span></h2></div>
   <div class="kb"><figure style="--h:calc(var(--u) * 31);--i:0;--p:22% 50%"><img data-i="pan_dosya" alt="PAN teklif dosyası"></figure><figure style="--h:calc(var(--u) * 39);--i:1;--p:50% 0"><img data-i="pan_kv1" alt="PAN kampanya görseli, ilk dört ay yüzde elli indirim"></figure><figure style="--h:calc(var(--u) * 47);--i:2;--p:50% 0"><img data-i="pan_kv3" alt=""><img data-i="pan_kv3" alt="PAN kampanya görseli, yeni abonelere indirim"></figure></div>
 </section>
 
-<section class="s fnr" data-m="marka" data-t="bast: kimlik" data-isi="8" data-fx="fener">
+<section class="s fnr" data-m="marka" data-t="bast: kimlik" data-isi="9" data-fx="fener">
   <img class="dol kr" data-i="bast_rozet" alt=""><img class="dol ay2" data-i="bast_rozet" alt="bast logotipi ve ürün rozetleri">
   <div class="w"><h2><span class="g">bast için logotip ve rozetler</span><span>aynı kalemden çıktı.</span></h2><p class="p gel">Logotip, markaya adını veren tanrıça Bast'tan ilham alıyor. Her ürün özelliğinin kendi rozeti var.</p></div>
 </section>
@@ -500,13 +500,13 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <figure class="k1"><img data-i="bast_palet" alt="bast renk paleti"></figure><figure class="k2"><img data-i="bast_ikon" alt="bast ikon ızgarası"></figure><figure class="k0"><img data-i="bast_b" alt="Kum üzerinde bast b harfi"></figure>
 </section>
 
-<section class="s oda" data-m="marka" data-t="Doğrucan: alt markalar" data-isi="9" data-fx="oda" style="--bg:#fff;--fg:#141416">
+<section class="s oda" data-m="marka" data-t="Doğrucan: alt markalar" data-isi="10" data-fx="oda" style="--bg:#fff;--fg:#141416">
   <div class="w"><h2><span>The House Doğrucan Built:</span><span>One Name, Three Rooms</span></h2><p class="p gel" style="--d:.3s">1990'dan beri bilinen ad yerinde kaldı. Çocuk odası, yatak ve outlet için aynı addan üç alt marka kurduk. Her birinin kendi rengi, kendi yazısı ve kendi kılavuzu var.</p></div>
   <div class="odl"><div style="--c:linear-gradient(-45deg,#cb1569 calc(var(--u) * 4.6),#cb156900 0),linear-gradient(-45deg,#0091d8 calc(var(--u) * 9.2),#0091d800 0),linear-gradient(-45deg,#eb5307 calc(var(--u) * 13.8),#eb530700 0),linear-gradient(-45deg,#039e80 calc(var(--u) * 18.4),#039e8000 0),linear-gradient(#e6f5fd,#e6f5fd);--w:15.57;--y:.1"><img data-i="dg_k" alt="Doğrucan Kids"></div><div style="--c:linear-gradient(-45deg,#45537c calc(var(--u) * 7),#45537c00 0),linear-gradient(-45deg,#6587cb calc(var(--u) * 14),#6587cb00 0),linear-gradient(#e4e9f7,#e4e9f7);--w:22.1;--y:.57"><img data-i="dg_y" alt="Doğrucan Yatak"></div><div style="--c:linear-gradient(-45deg,#e01b22 calc(var(--u) * 10),#e01b2200 0),linear-gradient(#fce7e8,#fce7e8);--w:18.55;--y:.6"><img data-i="dg_o" alt="Doğrucan Outlet"></div></div>
   <img class="ad0" data-i="dg_ad" alt="Doğrucan">
 <div class="onay-kutu onay-20">Alperen'den onay bekliyor</div></section>
 
-<section class="s lt kdz" data-m="marka" data-t="Doğrucan Kids: kılavuz">
+<section class="s lt kdz" data-m="marka" data-t="Doğrucan Kids: kılavuz" data-isi="12">
   <div class="w"><h2><span class="g">Kids, kartvizitten</span><span>karton çantaya.</span></h2><p class="p gel" style="--d:.3s">Dört renk, tek logo. Zemin kuralları, evrak, paket ve dijital kullanım aynı kılavuzda gösteriliyor.</p></div>
   <div class="kt"><figure style="--c:#cb1569;--i:0"><img data-i="kd_kapak" alt="Doğrucan Kids kılavuzu, kapak"></figure><figure style="--c:#0091d8;--i:1"><img data-i="kd_basili" alt="Doğrucan Kids kılavuzu, basılı uygulamalar"></figure><figure style="--c:#eb5307;--i:2"><img data-i="kd_paket" alt="Doğrucan Kids kılavuzu, paketleme"></figure><figure style="--c:#039e80;--i:3"><img data-i="kd_dijital" alt="Doğrucan Kids kılavuzu, dijital kullanım"></figure></div>
 </section>
@@ -592,7 +592,7 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
 </ol></div>
 </section>
 
-<section class="s tyr" data-m="web" data-t="PAN Güvenlik sitesi" data-isi="11" style="--bg:#0a1538;--mute:#8e99c9">
+<section class="s tyr" data-m="web" data-t="PAN Güvenlik sitesi" data-isi="13" style="--bg:#0a1538;--mute:#8e99c9">
   <div class="w"><h2><span class="g">Beş çözüm sayfası,</span><span>tek hedef.</span></h2><p class="p gel" style="--d:.2s">PAN Güvenlik'in yeni sitesinde her çözüm kendi sayfasında anlatılıyor. Hepsi aynı yere çıkıyor: Ücretsiz Keşif Talebi.</p></div>
   <div class="ty" style="--tw:calc(var(--u) * 70)"><div class="cb"><i></i><i></i><i></i><span>pan.com.tr</span></div><div class="ek"><img data-i="pan_web" alt="PAN Güvenlik ana sayfası"><video data-v="pan_kaydir" muted loop playsinline preload="none"></video></div></div>
 </section>
@@ -620,12 +620,12 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <ol class="sn"><li data-s="cost of opening a company in turkey"><img data-i="kb5" alt=""><b>Cost of Opening a Company in Turkey (2026 Guide)</b></li><li data-s="llc or joint stock company"><img data-i="kb4" alt=""><b>LLC vs Joint Stock Company in Turkey: Which One Is Better for Foreigners?</b></li><li data-s="residence permit for business owners"><img data-i="kb2" alt=""><b>Residence Permit in Turkey for Business Owners: Process, Timeline &amp; Costs (2026)</b></li><li data-s="what happens after opening a company"><img data-i="kb1" alt=""><b>What Happens After Opening a Company in Turkey? Tax, Accounting &amp; Compliance Guide (2026)</b></li><li data-s="can foreigners get a residence permit"><img data-i="kb3" alt=""><b>Can Foreigners Get a Residence Permit by Opening a Company in Turkey? (2026 Guide)</b></li><li data-s="how to open a company as a foreigner"><img data-i="kb6" alt=""><b>How to Open a Company in Turkey as a Foreigner (2026 Guide)</b></li></ol>
 </section>
 
-<section class="s ay" data-m="web" data-t="bast ve Hünkar siteleri" data-fx="ayir" style="--bg:#c9242b">
+<section class="s ay" data-m="web" data-t="bast ve Hünkar siteleri" data-isi="15" data-fx="ayir" style="--bg:#c9242b">
   <div class="kap"><img data-i="hunkar_web" alt="Hünkar web sitesi ekranları"></div><div class="ayu"><div class="kap"><img data-i="bast_web" alt="bast web sitesi ekranları"></div></div>
   <div class="bicak"></div><span class="tag" style="left:calc(var(--u) * 2.2);top:calc(var(--u) * 2.2)">bast · e-ticaret</span><span class="tag" style="right:calc(var(--u) * 2.2);top:calc(var(--u) * 2.2)">Hünkar · kurumsal site</span>
 </section>
 
-<section class="s lt tlf" data-m="web" data-t="Telefonda" data-isi="12">
+<section class="s lt tlf" data-m="web" data-t="Telefonda" data-isi="14">
   <div class="w"><h2><span class="g">Aynı site,</span><span>avuç içinde.</span></h2><p class="p gel" style="--d:.3s">Telefonda ilk ekran işin tamamını yapıyor. PAN'da form hemen karşılıyor, Karatuluk'ta tek cümle ve tek düğme var.</p></div>
   <div class="tl"><figure style="--i:0;--b:calc(var(--u) * -13)"><img data-i="mb_kara1" alt="Karatuluk ana sayfası, telefon"></figure><figure style="--i:1;--b:calc(var(--u) * -7)"><img data-i="mb_kara2" alt="Karatuluk rehberi, telefon"></figure><figure style="--i:2;--b:calc(var(--u) * -1)"><img data-i="mb_pan1" alt="PAN ana sayfası, telefon"><video data-v="pan_mobil" muted loop playsinline preload="none"></video></figure></div>
 </section>
@@ -635,7 +635,7 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <div class="w"><h1><span class="g">Think sharper,</span><span class="g">act bolder,</span><span>mean more.</span></h1><div class="alt gel" style="--d:.45s"><p class="nm">Sosyal Medya &amp; İçerik</p><p>Takvimi, dili ve görsel fikri aynı elden çıkan sosyal medya yönetimi.</p></div></div>
 </section>
 
-<section class="s lt kp" data-m="sosyal" data-t="Kapsam" data-isi="14" data-fx="kapsam" style="--ac:var(--orange)">
+<section class="s lt kp" data-m="sosyal" data-t="Kapsam" data-isi="17" data-fx="kapsam" style="--ac:var(--orange)">
   <div class="w"><h2><span class="g">Her paylaşımın</span><span>bir işi olsun.</span></h2><div class="vz" aria-hidden="true"><div class="cz"></div><div class="cz"></div></div>
   <div class="ls"><div><h3>Yönetim</h3><ul><li><img data-i="i_samoussa" alt="">Sosyal medya stratejisi</li><li><img data-i="ev_lahmacun" alt="">Aylık içerik takvimi</li><li><img data-i="id_mac" alt="">Hesap yönetimi ve raporlama</li><li><img data-i="morc_b" alt="">Influencer ve içerik üreticisi iş birlikleri</li></ul></div><div><h3>İçerik</h3><ul><li><img data-i="iz_konak" alt="">Post, carousel, story ve reels</li><li><img data-i="h_museum" alt="">Ürün ve kampanya görselleri</li><li><img data-i="pi_kutu" alt="">Çekiliş ve etkileşim kurguları</li><li><img data-i="hu_piknik" alt="">Türkçe ve Fransızca metin</li></ul></div></div></div>
 </section>
@@ -649,12 +649,12 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
 </ol></div>
 </section>
 
-<section class="s kesik" data-m="sosyal" data-t="SORGEL" data-isi="15" style="--bg:#23331a;--fw:calc(var(--u) * 63);--p:38% 50%">
+<section class="s kesik" data-m="sosyal" data-t="SORGEL" data-isi="18" style="--bg:#23331a;--fw:calc(var(--u) * 63);--p:38% 50%">
   <div class="kg"><img data-i="hunkar_farm" alt="Hünkar bezelye ve havuç kampanya görseli"></div>
   <div class="w"><h2><span>Scaling Cold</span><span>Chain Brands</span><span>Across Europe</span></h2><div class="gel" style="--d:.35s"><p class="p">SORGEL, 2010'da Strazburg'da kurulan bir soğuk zincir dağıtıcısı. Hünkar ve Idéal Délices'i raftaki üründen, takip edilen markaya taşıdık.</p><p class="meta">SORGEL Distribution · Hünkar · Idéal Délices</p></div></div>
 </section>
 
-<section class="s ako" data-m="sosyal" data-t="Dört post, dört fikir" data-isi="16" data-fx="sira" data-ms="2300" data-ilk="1100">
+<section class="s ako" data-m="sosyal" data-t="Dört post, dört fikir" data-isi="19" data-fx="sira" data-ms="2300" data-ilk="1100">
   <div class="w"><h2><span class="g">Dört post,</span><span>dört ayrı fikir.</span></h2></div>
   <div class="ak"><figure data-q="0" style="--r:.8;--i:0;--p:50% 60%"><img data-i="i_nugget" alt="Idéal Délices nugget postu"></figure><figure data-q="1" style="--r:.75;--i:1;--p:45% 50%"><img data-i="h_mozza" alt="Hünkar mozza sticks postu"></figure><figure data-q="2" style="--r:.81;--i:2;--p:45% 50%"><img data-i="h_museum" alt="Hünkar nuggy cheese postu, müze duvarına bantlanmış paket"></figure><figure data-q="3" style="--r:1;--i:3;--p:50% 50%"><img data-i="i_burger" alt="Idéal Délices burger postu"></figure></div>
 </section>
@@ -702,7 +702,7 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <div class="ls"><div><h3>Reklam</h3><ul><li><img data-i="dg_pano" alt="">Medya planlama</li><li><img data-i="bast_collage" alt="">Meta, Google ve TikTok reklamları</li><li><img data-i="bast_kutu_acik" alt="">Reklam kreatifi ve prodüksiyon</li><li><img data-i="morc_b" alt="">Lansman ve kampanya yönetimi</li></ul></div><div><h3>E-ticaret</h3><ul><li><img data-i="pw_secim" alt="">Dönüşüm ve funnel optimizasyonu</li><li><img data-i="bp_kart" alt="">Sepet büyütme kurguları</li><li><img data-i="bast_web" alt="">Otomasyon stratejisi</li><li><img data-i="p_life" alt="">Raporlama ve analiz</li></ul></div></div></div>
 </section>
 
-<section class="s kesik yedi" data-m="performans" data-t="bast: 7X" data-fx="say" style="--bg:#000;--fw:calc(var(--u) * 58);--p:62% 50%">
+<section class="s kesik yedi" data-m="performans" data-t="bast: 7X" data-isi="21" data-fx="say" style="--bg:#000;--fw:calc(var(--u) * 58);--p:62% 50%">
   <div class="kg"><img data-i="p_life" alt="bast yaşam tarzı çekimi"></div>
   <div class="w"><h2><span class="g">The Making of a</span><span>Luxury Lovemark</span></h2><div><b class="num" data-say="7X">7X</b><p class="quote gel" style="--d:.3s">reklam getirisi (ROAS)</p></div><p class="p gel" style="--d:.4s">Telefon kılıfını bir stil parçası gibi konumladık; markayı, siteyi, sosyal medyayı ve reklamı aynı dilde kurduk.</p></div>
 </section>
@@ -748,7 +748,7 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <div class="bk4" aria-hidden="true"><i data-q="0"><img data-i="bdg1" alt=""></i><i data-q="1"><img data-i="bdg2" alt=""></i><i data-q="2"><img data-i="bdg3" alt=""></i><i data-q="3"><img data-i="bdg4" alt=""></i></div>
 </section>
 
-<section class="s ekr" data-m="magaza" data-t="Pro-Inter: ekranlar" data-isi="13" style="--bg:#062417;--mute:#6f9a85">
+<section class="s ekr" data-m="magaza" data-t="Pro-Inter: ekranlar" data-isi="16" style="--bg:#062417;--mute:#6f9a85">
   <div class="w"><h2><span class="g">Reyon konuşmaya</span><span>ekrandan başlıyor.</span></h2><p class="p gel" style="--d:.3s">Kasap, manav ve market için ayrı renk, ayrı içerik. Fiyat postta neyse ekranda da o. Mağazalardaki LED tabelalar bugün yayında.</p></div>
   <div class="e3"><figure style="--i:0;--g:#e9a98c"><div><img data-i="ek_domates" alt="Manav ekranı, domates"></div></figure><figure style="--i:1;--g:#1fa04c"><div><img data-i="ek_peynir" alt="Market ekranı, beyaz peynir"></div></figure><figure style="--i:2;--g:#d3202a"><div><img data-i="ek_et" alt="Kasap ekranı, antrikot"><video data-v="pi_kasap" muted loop playsinline preload="none"></video></div></figure></div>
 </section>
@@ -788,7 +788,7 @@ html:not(.akis) .onay-51{right:auto;left:calc(var(--u)*4.4);top:calc(var(--u)*22
   <ol><li style="--i:0;--c:var(--blue);--c2:#5f6cff"><i>1</i><h3>İçgörü ve analiz</h3><p>Markayı, pazarı ve müşteriyi dinleriz.</p></li><li style="--i:1;--c:var(--blue);--c2:#5f6cff"><i>2</i><h3>Strateji ve planlama</h3><p>Konumu, mesajı ve yol haritasını belirleriz.</p></li><li style="--i:2;--c:var(--violet);--c2:#d27afb"><i>3</i><h3>Kreatif ve kimlik</h3><p>Fikri görünür bir dile çeviririz.</p></li><li style="--i:3;--c:var(--violet);--c2:#d27afb"><i>4</i><h3>Dijital ürün ve geliştirme</h3><p>Siteyi ve dijital yüzeyleri kurarız.</p></li><li style="--i:4;--c:var(--orange);--c2:#f27a5c"><i>5</i><h3>Medya ve lansman</h3><p>Doğru kanalda, doğru anda yayına alırız.</p></li><li style="--i:5;--c:var(--orange);--c2:#f27a5c"><i>6</i><h3>Performans ve büyüme</h3><p>Ölçer, iyileştirir, büyütürüz.</p></li></ol>
 </section>
 
-<section class="s lt mdl" data-m="final" data-t="Çalışma modeli" data-isi="17">
+<section class="s lt mdl" data-m="final" data-t="Çalışma modeli" data-isi="20">
   <svg class="nn" viewBox="536 472 36.8 22.5" aria-hidden="true"><defs><linearGradient id="gn" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#006ab7"/><stop offset=".5" stop-color="#02b1e9"/><stop offset="1" stop-color="#80d8f4"/></linearGradient></defs><path class="a" d="M550.95 472.57H558V479.61L543.65 493.95H536.61V486.91Z"/><path class="b" d="M565.05 472.57H572.09V479.61L557.74 493.95H550.7V486.91Z"/></svg>
   <div class="w"><h2><span class="g">Your brand,</span><span>in expert hands.</span></h2><p class="p gel" style="--d:.3s">Adanmış ekip modelinde kıdemli kreatif ve strateji ekibimiz, sizin ekibinizin bir parçası gibi çalışır. Tam zamanlı kadro kurmadan aynı kalitede üretim yaparsınız.</p>
   <ul><li class="gel" style="--d:0.4s">Tasarım altyapısı henüz oturmamış markalar</li><li class="gel" style="--d:0.5s">Yeniden konumlanan şirketler</li><li class="gel" style="--d:0.6s">Kampanya hacmini büyütmek isteyen pazarlama ekipleri</li><li class="gel" style="--d:0.7s">Ek kadro yükü almadan üst düzey üretim isteyenler</li></ul></div>
@@ -1029,7 +1029,7 @@ k*=mix(1.,par,sag*(1.-0.));float al=clamp(max(c.a,max(k.r,max(k.g,k.b))),0.,1.);
     f.ad.forEach(function (n) { if (FX[n]) try { f.yer.push(FX[n](s, f.A) || {}); } catch (e) { console.error(n, e); } }); return f;
   }
   function cagir(s, k, a, b) { fxOf(s).yer.forEach(function (x) { if (x[k]) try { x[k](a, b); } catch (e) { console.error(s.dataset.t, k, e); } }); }
-  function gir(s) { if (s._in) return; s._in = 1; fxOf(s); cagir(s, 'boy'); void s.offsetWidth; s.classList.add('in'); s._t0 = performance.now(); if (!basim) $$('video', s).forEach(function (v) { vid(v); if (v.src && !calm) { try { v.currentTime = 0; } catch (e) {} v.play().catch(function () {}); } }); if (calm) cagir(s, 'dur'); else cagir(s, 'in'); }
+  function gir(s, on) { if (s._in) return; s._in = 1; fxOf(s); cagir(s, 'boy'); void s.offsetWidth; s.classList.add('in'); s._t0 = performance.now(); if (!basim && !on) $$('video', s).forEach(function (v) { vid(v); if (v.src && !calm) { try { v.currentTime = 0; } catch (e) {} v.play().catch(function () {}); } }); if (calm) cagir(s, 'dur'); else cagir(s, 'in'); }
   function cik(s) { if (!s._in) return; s._in = 0; s.classList.remove('in'); var f = fxOf(s); f.zam.forEach(function (t) { clearTimeout(t); clearInterval(t); }); f.zam = []; cagir(s, 'out'); $$('video', s).forEach(function (v) { v.pause(); }); }
   var son = 0;
   function kare(t) { requestAnimationFrame(kare); if (basim || document.hidden) return; var dt = Math.min(0.05, (t - son) / 1000); son = t; for (var i = 0; i < all.length; i++) { var s = all[i]; if (s._in && s._fx && !s.classList.contains('cikar')) for (var j = 0; j < s._fx.yer.length; j++) { var y = s._fx.yer[j]; if (y.kare) y.kare(Math.max(0, t - s._t0) / 1000, dt); } } if (gc) gc(t); }
@@ -1095,14 +1095,19 @@ k*=mix(1.,par,sag*(1.-0.));float al=clamp(max(c.a,max(k.r,max(k.g,k.b))),0.,1.);
   var hz; function hazirla() { clearTimeout(hz); if (akis || basim) return; hz = setTimeout(function hz0() { if (gson) { hz = setTimeout(hz0, 200); return; } var y = [list[cur + 1], list[cur - 1], list[cur + 2]]; for (var q = cur + 3; q < cur + 6 && list[q]; q++) if (/serit/.test(list[q].dataset.fx || '')) y.push(list[q]); all.forEach(function (s) { if (y.indexOf(s) < 0) s._k.classList.remove('x-hz'); });
     y.forEach(function (s, i) { if (!s) return; setTimeout(function () { if (gson || s._in) return; fxOf(s); if (!s._hz) { s._hz = 1; $$('img', s).forEach(function (im) { if (im.decode) im.decode().catch(function () {}); }); if (i !== 1) $$('video', s).forEach(vid); } cagir(s, 'hazir'); if (i < 1) { cagir(s, 'boy'); s._k.classList.add('x-hz'); s._k.inert = true; } }, i * 260); }); if (isL.length) { clearTimeout(isz); isz = setTimeout(isit, 1100); } }, 1250); }
   /* ekran kartı bir efekti ilk gördüğünde onu derler ve o an takılır. Bu derleme kapakta yapılır: sayfanın giriş hareketi, duran sayfanın altında bir kez oynar */
-  var isn = null, isz = 0, isL = [];
-  function isi(s, ac) { if (ac) { fxOf(s); cagir(s, 'boy'); } s._k.classList.toggle('x-isi', !!ac); s._k.classList.toggle('x-hz', !!ac); if (!s._in) { if (ac) void s.offsetWidth; s.classList.toggle('in', !!ac); s.classList.toggle('cam', !!ac && !!$('.kirik', s)); } }
-  function isiBit() { clearTimeout(isz); if (isn) { isi(isn, 0); isn = null; } }
+  var isn = [], isz = 0, isL = [];
+  function isi(s, ac) {
+    if (ac) { if (s._in) return; s._isi = []; s._k.classList.add('x-hz'); if (!s.classList.contains('op')) { var g = W + 2 * H, p = [W * 0.55 - g, W + H * 0.1 - g]; s._k.classList.add('x-gec'); [[s._k, tx(p[0]) + ' skewX(-45deg)', tx(p[1]) + ' skewX(-45deg)'], [s._k2, 'skewX(45deg) ' + tx(-p[0]), 'skewX(45deg) ' + tx(-p[1])]].forEach(function (x) { s._isi.push(x[0].animate([{ transform: x[1] }, { transform: x[2] }], { duration: 760, easing: E1, fill: 'both' })); }); } gir(s, 1); }
+    else if (s._isi) { s._isi.forEach(function (x) { x.cancel(); }); s._isi = null; cik(s); s._k.classList.remove('x-hz', 'x-gec'); }
+  }
+  /* kırılan cam ile eğik katman yalnız ekranda çizilirken derlenir: kapağın köşesinde gözle görülmeyen bir an */
+  function isiCam() { var d = document.createElement('div'); d.setAttribute('aria-hidden', 'true'); d.style.cssText = 'position:absolute;left:0;top:0;width:24px;height:24px;overflow:hidden;opacity:.02;pointer-events:none;z-index:50'; d.innerHTML = '<div style="position:absolute;left:0;top:0;width:40px;height:24px;overflow:hidden;transform-origin:0 100%;will-change:transform;transform:translate3d(-14px,0,0) skewX(-45deg)"><div style="width:40px;height:24px;transform-origin:0 100%;will-change:transform;transform:skewX(45deg) translate3d(14px,0,0);background:#111">N</div></div>'; var k = document.createElement('div'); k.className = 'kirik'; k.style.cssText = 'display:block;left:0;top:0;width:20px;height:20px;z-index:50;clip-path:polygon(8px 0,20px 0,12px 20px,0 20px);opacity:.02'; stage.appendChild(d); stage.appendChild(k); setTimeout(function () { d.remove(); k.remove(); }, 260); }
+  function isiBit() { clearTimeout(isz); isn.forEach(function (s) { isi(s, 0); }); isn = []; }
   function isit() {
-    isiBit(); if (gson || akis || basim || calm) return; var s = isL[0]; if (!s) return;
-    if (s._in || s === list[cur] || s.hidden || s._k.classList.contains('x-hz')) { isL.shift(); isz = setTimeout(isit, 0); return; }
-    yukle(s); Promise.all($$('img', s).map(function (i) { return i.decode ? i.decode().catch(function () {}) : 0; })).then(function () {
-      if (isL[0] !== s || gson || s._in || isn) return; isn = s; isi(s, 1); isz = setTimeout(function () { if (isn !== s) return; isL.shift(); isiBit(); isz = setTimeout(isit, 60); }, 800);
+    isiBit(); if (gson || akis || basim || calm) return; isL = isL.filter(function (s) { return !s._in && s !== list[cur] && !s.hidden; }); var G = isL.slice(0, 3), n = cur; if (!G.length) return;
+    G.forEach(yukle); Promise.all(G.reduce(function (a, s) { return a.concat($$('img', s)); }, []).map(function (i) { return i.decode ? i.decode().catch(function () {}) : 0; })).then(function () {
+      if (gson || isn.length || n !== cur) return; isn = G.filter(function (s) { return !s._in; }); isn.forEach(function (s) { isi(s, 1); });
+      isz = setTimeout(function () { isL = isL.filter(function (s) { return G.indexOf(s) < 0; }); isiBit(); isz = setTimeout(isit, 60); }, 800);
     });
   }
   function ilk(m) { return list.findIndex(function (s) { return s.dataset.m === m; }); }
@@ -1144,7 +1149,7 @@ k*=mix(1.,par,sag*(1.-0.));float al=clamp(max(c.a,max(k.r,max(k.g,k.b))),0.,1.);
   
   if (!studio) { var fit = function () {}, panel = function () {}, mode = function () {}; }
   olc(); if (studio) fit(); build(); requestAnimationFrame(kare); window.deckReady = true;
-  if (!studio) setTimeout(function () { isL = list.filter(function (s) { return s.hasAttribute('data-isi'); }).sort(function (a, b) { return (a.dataset.isi || 0) - (b.dataset.isi || 0); }); if (cur === 0) isit(); }, 2300);
+  if (!studio) setTimeout(function () { isL = list.filter(function (s) { return s.hasAttribute('data-isi'); }).sort(function (a, b) { return (a.dataset.isi || 0) - (b.dataset.isi || 0); }); if (cur === 0) { if (!akis && !calm) isiCam(); isz = setTimeout(isit, 120); } }, 2300);
   (function () { var L = list.slice(); L.slice(0, 7).forEach(yukle); function f() { var s = L.find(function (x) { return !x._yk; }); if (s) { yukle(s); setTimeout(f, 90); } } if (document.readyState === 'complete') setTimeout(f, 400); else window.addEventListener('load', function () { setTimeout(f, 400); }); })();
   window.__d = { go: function (i, j) { go(i, j !== false); }, git: function (i) { go(i); }, bitir: bitir, list: function () { return list.map(function (s) { return s.dataset.m + '/' + s.dataset.t; }); }, cur: function () { return cur; }, olc: olc, st: st, build: build, isi: isi, hazir: function (s) { fxOf(s); cagir(s, 'boy'); } }; window.__isiKapa = function () { isL = []; isiBit(); };
 })();
